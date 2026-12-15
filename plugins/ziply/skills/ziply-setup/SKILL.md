@@ -24,6 +24,7 @@ Keep it short and concrete:
 - **"What should we write next?"** Ranked topics from sales conversations, media and market intelligence, AI-visibility gaps and the team's own plans.
 - **"Brief me on a topic."** Why it matters, the evidence and the sources behind it.
 - **"Write it."** A blog post, page or eBook in the brand's voice, on Ziply's templates, after checking what the brand has already written, with internal links and an AI-readiness check.
+- **"Use our launch prompt."** or **"What prompts do we have?"** The prompts the company saved in its Ziply Prompts Library for social posts, blogs, pages and eBooks, used when writing.
 - **"Is this AI-ready?"** A blog post, page or eBook scored with Ziply's AI-readiness rules (the ones Site Audit uses), with what blocks it, how to fix each finding, and what each rule means.
 - **"What should this link to?"** Pages on the brand's own site to link to, found by meaning among the pages of its Site Audit crawl.
 - **"What have we already written about this?"** The brand's saved blogs and eBooks on a subject, found by meaning.

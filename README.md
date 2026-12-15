@@ -37,7 +37,8 @@ plugins/ziply/
 ├── assets/icon.png                ChatGPT icon
 ├── skills/                        9 skills: setup, find topics, brief, long-form, readiness check, refresh, social, Reddit, save
 │                                  (long-form and social carry Ziply's method and templates in references/;
-│                                  references/library.md holds the rules for library files)
+│                                  references/library.md holds the rules for library files,
+│                                  references/prompts.md the rules for saved prompts)
 └── commands/                      /ziply:status, topics, brief, write, check, refresh, files, social, reddit, push
 ```
 

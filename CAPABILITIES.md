@@ -28,6 +28,7 @@ to review. It can also update draft blogs and eBooks. It never publishes anythin
 | "What have we written about pricing?" | Your saved blogs and eBooks on the subject, found by meaning, with the passages that match, their status and a link to each |
 | "What do our files say about this?" / "Find our Acme case study." | The files you uploaded to the Assets page (PDF, Word (.docx) and text documents, subtitle files, and the transcripts of audio and video recordings), found by meaning, each marked internal or public, with the closest passage; any file can then be read in full. Images are listed by name and tag |
 | "Write a blog post on it." | A blog post, landing page, pillar page, cluster page or eBook in your brand's voice, on one of Ziply's templates, built from the topic's evidence, after checking what you've already written, with internal links and an AI-readiness check |
+| "What prompts do we have?" / "Use our launch prompt for this." | The prompts your company saved in the Prompts Library for social posts, blogs, pages and eBooks, listed by title, type and tags; the one you choose is read in full and followed when writing |
 | "Is this blog post AI-ready?" | Its AI-readiness score from Ziply's rules (the ones Site Audit runs on your site), each dimension's score, what blocks it, how to fix each finding, and what couldn't be measured and why |
 | "What does ZR-AEO-01 mean?" | What an AI-readiness rule checks, what passes, its severity and how to fix it |
 | "What should this link to?" | Pages on your own site that fit the content, found by meaning among the pages of your Site Audit crawl, written into the text with descriptive anchors |
@@ -65,6 +66,7 @@ In Claude Cowork and Claude Code you can also type these:
 | Authority pillars and content clusters | Choosing topics, tagging drafts, and matching links |
 | Competitors, and brands AI engines mention alongside yours | Positioning and comparison content |
 | Digital twins: a person's voice guide, sample passages and voice profile | Writing in that person's voice |
+| Prompts Library: your saved prompts, with their type and tags | Writing the way your own prompts ask, when you choose one |
 | Topic queue and topic briefs | Deciding what to write and grounding it in evidence |
 | Saved blogs and eBooks: text, outline, tags and SEO details | Avoiding repetition, linking related content, promoting it on social, and editing drafts |
 | Library files (Assets page): documents, subtitle files and recording transcripts, their visibility (internal or public) and tags; images by name and tag | Using your own case studies, reports and webinar content as evidence in briefs, writing, refreshes and social posts |
@@ -77,6 +79,10 @@ The plugin carries Ziply's writing method and standard templates, the same ones 
 uses: 14 blog templates, 15 landing-page templates, pillar and cluster page structures, 26 eBook
 templates and the social post types per channel. It tells you which template it used. Your own
 templates (presets) in Ziply aren't read yet: paste one if you want it followed.
+
+Your saved prompts (Prompts Library) are read. Name one, or the assistant offers one when it clearly
+fits; it never applies one you didn't choose. What you ask for in the conversation and your brand's
+restrictions come before a saved prompt.
 
 ## How it checks AI readiness
 
